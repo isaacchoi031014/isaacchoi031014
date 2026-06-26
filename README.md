@@ -38,3 +38,5 @@
 ![Trophies](https://github-profile-trophy.vercel.app/?username=isaacchoi031014&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1)
 
 </div>
+
+<!-- profile readme -->
